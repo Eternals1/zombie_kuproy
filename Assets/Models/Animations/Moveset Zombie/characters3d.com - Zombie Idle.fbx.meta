@@ -1,0 +1,931 @@
+fileFormatVersion: 2
+guid: 602d03e7ece01a24a8b48b967ec8b60b
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: "Copied Avatar Rig Configuration mis-match. Bone length in
+      copied configuration does not match position in animation file:\n\t'characters3d.com___L_Upper_Leg'
+      : position error = 8.221893 mm\n\t'characters3d.com___L_Lower_Leg' : position
+      error = 16.944876 mm\n\t'characters3d.com___L_Foot' : position error = 60.672993
+      mm\n\t'characters3d.com___L_Toes' : position error = 19.504654 mm\n\t'characters3d.com___R_Upper_Leg'
+      : position error = 9.149150 mm\n\t'characters3d.com___R_Lower_Leg' : position
+      error = 17.052744 mm\n\t'characters3d.com___R_Foot' : position error = 60.341915
+      mm\n\t'characters3d.com___R_Toes' : position error = 20.307690 mm\n"
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: www.characters3d.com | T-Pose
+      takeName: www.characters3d.com | T-Pose
+      internalID: 9136620304992010541
+      firstFrame: 0
+      lastFrame: 1
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: www.characters3d.com | Zombie Idle 2
+      takeName: www.characters3d.com | Zombie Idle 2
+      internalID: 5667320268489256540
+      firstFrame: 0
+      lastFrame: 330
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: characters3d.com___Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Upper_Leg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Upper_Leg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Lower_Leg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Lower_Leg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Foot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Foot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___Chest
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Shoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Shoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Upper_Arm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Upper_Arm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Lower_Arm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Lower_Arm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Hand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Hand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Toes
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Toes
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Thumb_Proximal
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Thumb_Intermediate
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Thumb_Distal
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Index_Proximal
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Index_Intermediate
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Index_Distal
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Middle_Proximal
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Middle_Intermediate
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Middle_Distal
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Ring_Proximal
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Ring_Intermediate
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Ring_Distal
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Little_Proximal
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Little_Intermediate
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___L_Little_Distal
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Thumb_Proximal
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Thumb_Intermediate
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Thumb_Distal
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Index_Proximal
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Index_Intermediate
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Index_Distal
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Middle_Proximal
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Middle_Intermediate
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Middle_Distal
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Ring_Proximal
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Ring_Intermediate
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Ring_Distal
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Little_Proximal
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Little_Intermediate
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___R_Little_Distal
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: characters3d.com___Upper_Chest
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Zombie(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Zombie
+      parentName: Zombie(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -6.123234e-17, y: 1, z: 6.123234e-17, w: 6.123234e-17}
+      scale: {x: 0.0095757, y: 0.0095757, z: 0.0095757}
+    - name: mesh_zombie1
+      parentName: Zombie
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 0.99999976, z: 0.99999976}
+    - name: characters3d.com___Hips
+      parentName: Zombie(Clone)
+      position: {x: 0.0000021497906, y: 1.0870391, z: -0.0022605998}
+      rotation: {x: 0.00000012192592, y: 0.00000065334723, z: -0.000021628533, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___Spine
+      parentName: characters3d.com___Hips
+      position: {x: -0, y: 0.088617854, z: 0.0026427077}
+      rotation: {x: 0.0149056, y: -0.00000033089836, z: 0.00002163587, w: 0.9998889}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___Chest
+      parentName: characters3d.com___Spine
+      position: {x: -0, y: 0.10343325, z: 1.2898055e-10}
+      rotation: {x: 1.7347235e-18, y: -2.2281268e-14, z: 6.8308857e-13, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___Upper_Chest
+      parentName: characters3d.com___Chest
+      position: {x: -0, y: 0.11820957, z: 5.528193e-11}
+      rotation: {x: 1.7347235e-18, y: 0, z: 4.506368e-29, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___Neck
+      parentName: characters3d.com___Upper_Chest
+      position: {x: -0, y: 0.13298573, z: 0.000000005965532}
+      rotation: {x: -0.014905682, y: 4.601734e-14, z: 2.2671302e-13, w: 0.9998889}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___Head
+      parentName: characters3d.com___Neck
+      position: {x: -0, y: 0.09557632, z: 0.007773752}
+      rotation: {x: 0, y: 0, z: 2.3191427e-31, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___Head_Tip
+      parentName: characters3d.com___Head
+      position: {x: -0, y: 0.22895645, z: 0.018622292}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Shoulder
+      parentName: characters3d.com___Upper_Chest
+      position: {x: -0.060194917, y: 0.10701716, z: 0.00091653544}
+      rotation: {x: 0.56143147, y: -0.4324937, z: 0.5547958, w: 0.4358274}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Upper_Arm
+      parentName: characters3d.com___L_Shoulder
+      position: {x: -5.9506726e-11, y: 0.13242014, z: -0.0000000012576481}
+      rotation: {x: -0.12375673, y: -0.02739403, z: 0.008610321, w: 0.99189705}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Lower_Arm
+      parentName: characters3d.com___L_Upper_Arm
+      position: {x: -5.452233e-10, y: 0.23931108, z: -0.00000000234805}
+      rotation: {x: 0.00000017171571, y: -0.0077212323, z: 0.0000002013921, w: 0.9999702}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Hand
+      parentName: characters3d.com___L_Lower_Arm
+      position: {x: 0.0000000055339506, y: 0.25101626, z: 0.000000004597414}
+      rotation: {x: 0.0294039, y: 0.09615231, z: 0.050862998, w: 0.9936313}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Little_Proximal
+      parentName: characters3d.com___L_Hand
+      position: {x: -0.044189423, y: 0.11516277, z: -0.007204455}
+      rotation: {x: -0.023959445, y: 0.07764896, z: -0.104545966, w: 0.9911946}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Little_Intermediate
+      parentName: characters3d.com___L_Little_Proximal
+      position: {x: -0.0033920708, y: 0.034039672, z: -4.121391e-10}
+      rotation: {x: 0.00031106448, y: -0.0077315136, z: 0.059094727, w: 0.9982224}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Little_Distal
+      parentName: characters3d.com___L_Little_Intermediate
+      position: {x: 0.0005334878, y: 0.028134754, z: 9.54285e-10}
+      rotation: {x: 0.00077171274, y: 0.010652715, z: 0.05334978, w: 0.99851876}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Little_Distal_Tip
+      parentName: characters3d.com___L_Little_Distal
+      position: {x: 0.0028585827, y: 0.022624917, z: 5.753562e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Ring_Proximal
+      parentName: characters3d.com___L_Hand
+      position: {x: -0.014506116, y: 0.12772812, z: -0.008358435}
+      rotation: {x: -0.023829585, y: 0.033151504, z: -0.09277911, w: 0.9948493}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Ring_Intermediate
+      parentName: characters3d.com___L_Ring_Proximal
+      position: {x: -0.0029801757, y: 0.038464952, z: 4.71196e-10}
+      rotation: {x: 0.00021609584, y: -0.007787043, z: 0.0495182, w: 0.9987428}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Ring_Distal
+      parentName: characters3d.com___L_Ring_Intermediate
+      position: {x: 0.00082501856, y: 0.03790484, z: -4.1366313e-10}
+      rotation: {x: 0.00020387507, y: 0.004762046, z: 0.021057805, w: 0.9997669}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Ring_Distal_Tip
+      parentName: characters3d.com___L_Ring_Distal
+      position: {x: 0.0021551596, y: 0.033688687, z: -3.0960948e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Thumb_Proximal
+      parentName: characters3d.com___L_Hand
+      position: {x: 0.02085988, y: 0.04627758, z: 0.023568843}
+      rotation: {x: 0.12152533, y: 0.06325741, z: -0.29135218, w: 0.9467545}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Thumb_Intermediate
+      parentName: characters3d.com___L_Thumb_Proximal
+      position: {x: 0.008573409, y: 0.043944597, z: 4.4299062e-10}
+      rotation: {x: 0.0010633062, y: 0.009784785, z: -0.08429074, w: 0.9963926}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Thumb_Distal
+      parentName: characters3d.com___L_Thumb_Intermediate
+      position: {x: 0.0010574223, y: 0.044263523, z: 9.989286e-11}
+      rotation: {x: -0.0017113619, y: 0.015099298, z: -0.1362963, w: 0.9905516}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Thumb_Distal_Tip
+      parentName: characters3d.com___L_Thumb_Distal
+      position: {x: -0.009630825, y: 0.037780605, z: 7.500419e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Middle_Proximal
+      parentName: characters3d.com___L_Hand
+      position: {x: 0.014975427, y: 0.13933483, z: -0.0068256413}
+      rotation: {x: -0.02418754, y: 0.012488602, z: -0.09554218, w: 0.9950531}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Middle_Intermediate
+      parentName: characters3d.com___L_Middle_Proximal
+      position: {x: -0.0036923548, y: 0.043959506, z: 6.9243655e-10}
+      rotation: {x: 0.00013039989, y: -0.0057088574, z: 0.0608315, w: 0.99813175}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Middle_Distal
+      parentName: characters3d.com___L_Middle_Intermediate
+      position: {x: 0.0014456769, y: 0.038082566, z: 0.0000000013429948}
+      rotation: {x: 0.0001282983, y: 0.002541611, z: 0.012497891, w: 0.9999187}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Middle_Distal_Tip
+      parentName: characters3d.com___L_Middle_Distal
+      position: {x: 0.002246679, y: 0.03564906, z: -1.5365902e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Index_Proximal
+      parentName: characters3d.com___L_Hand
+      position: {x: 0.043720067, y: 0.14201657, z: -0.00052866404}
+      rotation: {x: -0.02382122, y: 0.017937614, z: -0.078498654, w: 0.9964682}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Index_Intermediate
+      parentName: characters3d.com___L_Index_Proximal
+      position: {x: -0.0018764309, y: 0.038002875, z: -9.474143e-10}
+      rotation: {x: 0.000034103115, y: -0.002194689, z: 0.033723373, w: 0.9994288}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Index_Distal
+      parentName: characters3d.com___L_Index_Intermediate
+      position: {x: 0.0006495463, y: 0.03583845, z: 1.998253e-10}
+      rotation: {x: 0.000033165183, y: 0.0011843268, z: 0.009763175, w: 0.99995166}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Index_Distal_Tip
+      parentName: characters3d.com___L_Index_Distal
+      position: {x: 0.0012268855, y: 0.032563955, z: -1.4871589e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Shoulder
+      parentName: characters3d.com___Upper_Chest
+      position: {x: 0.060194917, y: 0.107008696, z: 0.0006325621}
+      rotation: {x: 0.560013, y: 0.4332539, z: -0.5562806, w: 0.4350039}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Upper_Arm
+      parentName: characters3d.com___R_Shoulder
+      position: {x: 3.9980578e-11, y: 0.13242012, z: -0.0000000011188149}
+      rotation: {x: -0.12389303, y: 0.028235232, z: -0.006392523, w: 0.9918732}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Lower_Arm
+      parentName: characters3d.com___R_Upper_Arm
+      position: {x: 8.5373314e-10, y: 0.23956026, z: 0.0000000046857447}
+      rotation: {x: 0.00000035061709, y: 0.0075520384, z: -0.000000042621895, w: 0.9999715}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Hand
+      parentName: characters3d.com___R_Lower_Arm
+      position: {x: 0.0000000047336224, y: 0.25056666, z: -0.0000000039146535}
+      rotation: {x: 0.027750473, y: -0.09573149, z: -0.049587477, w: 0.99378395}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Little_Proximal
+      parentName: characters3d.com___R_Hand
+      position: {x: 0.038257215, y: 0.103525296, z: -0.005117029}
+      rotation: {x: -0.024108393, y: -0.03602673, z: 0.1397226, w: 0.98924136}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Little_Intermediate
+      parentName: characters3d.com___R_Little_Proximal
+      position: {x: 0.0070591015, y: 0.039976776, z: 2.0132133e-10}
+      rotation: {x: 0.0015008055, y: 0.021860756, z: -0.105992, w: 0.99412555}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Little_Distal
+      parentName: characters3d.com___R_Little_Intermediate
+      position: {x: -0.0011949268, y: 0.031717177, z: 3.664546e-10}
+      rotation: {x: 0.003565079, y: -0.029428856, z: -0.082764216, w: 0.99612814}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Little_Distal_Tip
+      parentName: characters3d.com___R_Little_Distal
+      position: {x: -0.0058641783, y: 0.028423892, z: 0.0000000014594139}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Thumb_Proximal
+      parentName: characters3d.com___R_Hand
+      position: {x: -0.02019921, y: 0.04499112, z: 0.022110317}
+      rotation: {x: 0.11904164, y: -0.059080593, z: 0.29826054, w: 0.9451874}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Thumb_Intermediate
+      parentName: characters3d.com___R_Thumb_Proximal
+      position: {x: -0.00760071, y: 0.04256422, z: 9.136855e-10}
+      rotation: {x: 0.001094022, y: -0.010940837, z: 0.07701444, w: 0.99696934}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Thumb_Distal
+      parentName: characters3d.com___R_Thumb_Intermediate
+      position: {x: -0.001011189, y: 0.044877093, z: -2.3232317e-10}
+      rotation: {x: -0.00095248816, y: -0.010422574, z: 0.11338331, w: 0.9934962}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Thumb_Distal_Tip
+      parentName: characters3d.com___R_Thumb_Distal
+      position: {x: 0.008611897, y: 0.04147288, z: 1.0977793e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Index_Proximal
+      parentName: characters3d.com___R_Hand
+      position: {x: -0.041482314, y: 0.14152482, z: -0.00021558075}
+      rotation: {x: -0.022328064, y: -0.017401837, z: 0.07484044, w: 0.9967937}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Index_Intermediate
+      parentName: characters3d.com___R_Index_Proximal
+      position: {x: 0.0016816834, y: 0.037395403, z: -2.041321e-10}
+      rotation: {x: 0.0000140214015, y: 0.0013976605, z: -0.03485371, w: 0.9993915}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Index_Distal
+      parentName: characters3d.com___R_Index_Intermediate
+      position: {x: -0.000885918, y: 0.035758138, z: -2.312673e-10}
+      rotation: {x: 0.000007824558, y: -0.00029542684, z: -0.00032292196, w: 0.99999994}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Index_Distal_Tip
+      parentName: characters3d.com___R_Index_Distal
+      position: {x: -0.0007957661, y: 0.031308707, z: -2.058239e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Middle_Proximal
+      parentName: characters3d.com___R_Hand
+      position: {x: -0.014073734, y: 0.13462022, z: -0.00618734}
+      rotation: {x: -0.022756621, y: -0.008252503, z: 0.094356366, w: 0.9952442}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Middle_Intermediate
+      parentName: characters3d.com___R_Middle_Proximal
+      position: {x: 0.003608154, y: 0.042588856, z: 0.0000000019925805}
+      rotation: {x: 0.00013860538, y: 0.005692991, z: -0.06017069, w: 0.99817187}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Middle_Distal
+      parentName: characters3d.com___R_Middle_Intermediate
+      position: {x: -0.0014403894, y: 0.040093318, z: 1.5725896e-10}
+      rotation: {x: 0.000100210695, y: -0.0021193412, z: -0.011456582, w: 0.99993217}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Middle_Distal_Tip
+      parentName: characters3d.com___R_Middle_Distal
+      position: {x: -0.0021677632, y: 0.03681902, z: 8.1567995e-11}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Ring_Proximal
+      parentName: characters3d.com___R_Hand
+      position: {x: 0.017298825, y: 0.12777038, z: -0.008779971}
+      rotation: {x: -0.022457449, y: -0.03697636, z: 0.094889104, w: 0.99454737}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Ring_Intermediate
+      parentName: characters3d.com___R_Ring_Proximal
+      position: {x: 0.0034178495, y: 0.04040367, z: 4.3209096e-11}
+      rotation: {x: 0.00020231499, y: 0.0075272573, z: -0.057543572, w: 0.9983146}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Ring_Distal
+      parentName: characters3d.com___R_Ring_Intermediate
+      position: {x: -0.0011355764, y: 0.03692043, z: 0.0000000012518585}
+      rotation: {x: 0.0002363829, y: -0.004623696, z: -0.020415211, w: 0.9997809}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Ring_Distal_Tip
+      parentName: characters3d.com___R_Ring_Distal
+      position: {x: -0.0022822716, y: 0.031820185, z: -1.5695416e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Upper_Leg
+      parentName: characters3d.com___Hips
+      position: {x: -0.10599128, y: -0.049314573, z: 0.00010568619}
+      rotation: {x: 0.0033685227, y: 0.022627229, z: 0.99973565, w: 0.002303196}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Lower_Leg
+      parentName: characters3d.com___L_Upper_Leg
+      position: {x: -0.0000000011514205, y: 0.47039202, z: 1.6130343e-10}
+      rotation: {x: -0.074288405, y: -0.00016612247, z: 0.004971523, w: 0.9972244}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Foot
+      parentName: characters3d.com___L_Lower_Leg
+      position: {x: 0.0000000011328647, y: 0.47692287, z: 0.0000000037789647}
+      rotation: {x: 0.5486202, y: -0.060916957, z: -0.03990376, w: 0.83289415}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Toes
+      parentName: characters3d.com___L_Foot
+      position: {x: -2.8493158e-10, y: 0.19046418, z: -0.0000000017257147}
+      rotation: {x: 0.24808073, y: 0.054147463, z: -0.013889552, w: 0.9671252}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___L_Toes_Tip
+      parentName: characters3d.com___L_Toes
+      position: {x: -8.71724e-11, y: 0.07955491, z: -1.9447648e-11}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Upper_Leg
+      parentName: characters3d.com___Hips
+      position: {x: 0.10599128, y: -0.049314573, z: 0.0013008118}
+      rotation: {x: -0.003633347, y: 0.019785212, z: 0.9997949, w: -0.002341213}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Lower_Leg
+      parentName: characters3d.com___R_Upper_Leg
+      position: {x: 0.0000000013437942, y: 0.47047493, z: 5.1362775e-10}
+      rotation: {x: -0.06994102, y: 0.00014787196, z: -0.0049778568, w: 0.9975387}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Foot
+      parentName: characters3d.com___R_Lower_Leg
+      position: {x: -0.000000004883039, y: 0.4765615, z: -0.0000000012508641}
+      rotation: {x: 0.54652417, y: 0.06099942, z: 0.0399806, w: 0.8342613}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Toes
+      parentName: characters3d.com___R_Foot
+      position: {x: 5.106759e-10, y: 0.18977335, z: -0.0000000027067644}
+      rotation: {x: 0.24907772, y: -0.054663934, z: 0.014082585, w: 0.96683705}
+      scale: {x: 1, y: 1, z: 1}
+    - name: characters3d.com___R_Toes_Tip
+      parentName: characters3d.com___R_Toes
+      position: {x: 1.12810525e-10, y: 0.08035725, z: -4.798102e-12}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 60049e8628fa01d489744fb64228527f,
+    type: 3}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 2
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
